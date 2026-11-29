@@ -1,0 +1,11 @@
+A: feature,A: mean |SHAP|,B: feature,B: mean |SHAP|
+amt,1.59,amt,1.511
+amt_vs_card_avg,0.642,amt_vs_card_avg,1.122
+city_pop,0.629,category_shopping_pos,0.735
+hour,0.47,category_shopping_net,0.652
+category_shopping_pos,0.465,hour,0.648
+category_home,0.413,category_home,0.543
+category_entertainment,0.4,hours_since_prev,0.494
+age,0.394,category_entertainment,0.479
+card_txn_24h,0.365,card_txn_24h,0.409
+category_shopping_net,0.324,category_misc_net,0.366

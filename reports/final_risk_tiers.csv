@@ -1,0 +1,7 @@
+tier,transactions,fraud_cases,share_of_transactions_%,share_of_fraud_%,fraud_rate_in_tier_%,model
+High,1930,1571,0.35,73.2,81.4,"Model B (primary, without city_pop and age)"
+Medium,4264,409,0.77,19.1,9.59,"Model B (primary, without city_pop and age)"
+Low,549525,165,98.89,7.7,0.03,"Model B (primary, without city_pop and age)"
+High,1901,1694,0.34,79.0,89.11,"Model A (benchmark, all features)"
+Medium,2010,274,0.36,12.8,13.63,"Model A (benchmark, all features)"
+Low,551808,177,99.3,8.3,0.03,"Model A (benchmark, all features)"

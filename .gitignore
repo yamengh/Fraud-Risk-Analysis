@@ -1,0 +1,17 @@
+# data and trained models are regenerated (see README)
+data/raw/
+data/processed/
+models/
+
+# local environment and tools
+.venv/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+kaggle.json
+access_token
+
+# local planning notes
+docs/

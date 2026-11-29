@@ -1,0 +1,11 @@
+,Sparkov,PaySim
+Rows,"1,852,394","6,362,620"
+Original columns,22,11
+Missing values,0,0
+Fraud cases,"9,651","8,213"
+Fraud rate,"0.521% (train 0.579%, test 0.386%)","0.129% (only in CASH_OUT, TRANSFER)"
+Period,2019-01-01 to 2020-12-31,743 hourly steps (~31 days)
+Time-based split provided,"Yes (1,296,675 train / 555,719 test)",No (can be created from step)
+Feature types,"Named: amount, category, merchant, time, customer age/job/location, merchant location","Named: type, amount, origin/destination balances before and after, step"
+Entities,"999 cards, 693 merchants, 14 categories","6,353,307 origin accounts (almost all appear once)"
+Main caveats,"Synthetic; contains personal-data columns (names, street, card number) to drop",Balance columns leak the label (97.8% of fraud vs 0.00% of legit empty the account); built-in rule catches 0.19% of fraud

@@ -1,0 +1,4 @@
+tier,transactions,fraud_cases,share of transactions,share of all fraud,fraud rate in tier
+High,1901,1694,0.34 %,79.0 %,89.11 %
+Medium,2010,274,0.36 %,12.8 %,13.63 %
+Low,551808,177,99.3 %,8.3 %,0.03 %
