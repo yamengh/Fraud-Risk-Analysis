@@ -13,5 +13,3 @@ pytest-cache-files-*/
 kaggle.json
 access_token
 
-# local planning notes
-docs/

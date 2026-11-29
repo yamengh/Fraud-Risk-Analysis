@@ -28,6 +28,11 @@ analyst review transactions and assess new ones.
   (5 repetitions), neither model loses performance on new customers (Model B PR-AUC 0.836 seen vs 0.844 unseen;
   Model A 0.891 vs 0.899), so Model A's advantage is not caused by memorising individual customers.
 
+## Documentation
+
+Detailed documentation is in [`docs/`](docs/README.md): project brief, dataset comparison, data and features,
+methodology, results, architecture, dashboard guide, testing, decisions log and glossary.
+
 ## Project structure
 
 ```
@@ -41,6 +46,7 @@ notebooks/02_modeling.ipynb               model comparison, calibration, risk ti
 notebooks/03_ablation.ipynb               ablation without city population and age
 notebooks/04_unseen_cardholders.ipynb     evaluation on held-out cardholders
 tests/                        unit tests (pytest)
+docs/                         project documentation
 reports/                      result tables (CSV/JSON) and figures
 ```
 
