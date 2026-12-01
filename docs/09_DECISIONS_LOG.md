@@ -55,7 +55,7 @@ Every important decision, why it was made, the alternatives, and the supervisor'
 ### D-009 — Evaluate on unseen cardholders
 * **Decision:** hold out 20 % of cardholders completely; 5 repetitions.
 * **Why:** 908 of 999 cards appear in both training and test, so the normal test mostly measures known customers.
-* **Result:** no performance drop for either model on new customers.
+* **Result:** no performance drop for either model on new customers — good evidence, within this synthetic dataset, that Model A's advantage is not simply memorisation of cardholders. Not generalised beyond the dataset (supervisor's caution).
 * **Supervisor:** 💡 Suggested ("particularly valuable")
 
 ### D-010 — PR-AUC as the main metric; thresholds and calibration on validation

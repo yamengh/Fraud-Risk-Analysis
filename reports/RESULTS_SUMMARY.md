@@ -138,5 +138,5 @@ Low 549,525 (98.89 %), 165 fraud (7.7 %). High + Medium = 1.11 % of transactions
 
 Unseen cardholders (`notebooks/04_unseen_cardholders.ipynb`; 199 cards held out, 5 repetitions; mean ± std test PR-AUC):
 Model A seen 0.891 ± 0.005, unseen 0.899 ± 0.026; Model B seen 0.836 ± 0.010, unseen 0.844 ± 0.031.
-→ No loss on new customers; Model A's advantage persists for unseen customers, so it is not memorisation of individuals —
+→ No loss on new customers; Model A's advantage persists for unseen customers — within this synthetic dataset, good evidence it is not simply memorisation of individuals (not generalised beyond the dataset) —
 city_pop/age carry generator-specific fraud information. Model B stays primary (no demographic attributes).

@@ -26,7 +26,8 @@ analyst review transactions and assess new ones.
 * With Model B, reviewing the High and Medium tiers (1.1 % of transactions) covers 92.3 % of all fraud.
 * **Unseen cardholders** (`notebooks/04_unseen_cardholders.ipynb`): with 20 % of cardholders held out completely
   (5 repetitions), neither model loses performance on new customers (Model B PR-AUC 0.836 seen vs 0.844 unseen;
-  Model A 0.891 vs 0.899), so Model A's advantage is not caused by memorising individual customers.
+  Model A 0.891 vs 0.899). Within this synthetic dataset, this is good evidence that Model A's advantage is not simply
+  due to memorising individual cardholders; the result is not generalised beyond the dataset.
 
 ## Documentation
 

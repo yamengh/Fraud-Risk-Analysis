@@ -88,11 +88,14 @@ Figure: [`calibration_curve.png`](../reports/figures/calibration_curve.png)
 **What this shows**
 
 * **Neither model gets worse on new customers** — the differences are smaller than the variation between repetitions.
-* Model A keeps its advantage on new customers, so its extra accuracy is **not memorisation of individuals**. In this
+* Model A keeps its advantage on new customers. Within this dataset, this is good evidence that its extra accuracy is
+  **not simply memorisation of individual cardholders**. In this
   synthetic data, city population and age carry fraud information that transfers between customers (the generator links
   customer profiles to fraud; the EDA also showed different fraud rates by age group).
 * Model B still stays primary: it does not depend on demographic attributes (age is sensitive), and such
   generator-specific links cannot be assumed for real customers. The cost of this choice is about 0.05 PR-AUC.
+* **Caution:** the held-out cardholders come from the same simulator as the training data, so these conclusions apply to
+  the Sparkov data only and are **not generalised beyond the dataset** (e.g. to real customers).
 
 Figure: [`unseen_cardholders.png`](../reports/figures/unseen_cardholders.png)
 
@@ -103,7 +106,7 @@ Figure: [`unseen_cardholders.png`](../reports/figures/unseen_cardholders.png)
 | RQ1 | Class-weighted LightGBM performed best; tree ensembles clearly beat logistic regression. |
 | RQ2 | Calibrated probabilities + tiers: 1.1 % of transactions (High + Medium) contain 92.3 % of fraud (Model B). |
 | RQ3 | Mostly behaviour (amount, amount vs card's usual, hour, category); the full model also relies strongly on two customer attributes, which led to Model B. |
-| RQ4 | Both models perform as well on unseen cardholders as on known ones. |
+| RQ4 | Within this synthetic dataset, both models perform as well on unseen cardholders as on known ones; not generalised beyond the dataset. |
 
 ## 7. Limitations
 

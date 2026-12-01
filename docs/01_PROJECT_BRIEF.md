@@ -72,6 +72,7 @@ class-imbalance handling, calibrated risk scoring, SHAP explanations, a prototyp
 | Sep 2026 | Another student has a similar ML + LLM project → focus on **risk scoring and explainable ML**; title finalised | LLM removed from core scope; title adopted |
 | Oct 2026 | Prioritise dataset selection and methodology; PaySim or Sparkov preferred over IEEE-CIS; compare 2–3 datasets, run EDA, start with a baseline; send a short report with comparison, methodology and architecture diagram | Progress report of 21 Nov 2026 |
 | Nov 2026 | Very pleased. Sparkov approved; chronological split appropriate, but discuss the shared validation set as a limitation; **use Model B as the primary model and Model A as a benchmark**; an unseen-cardholder experiment would be valuable; distinguish raw scores from calibrated probabilities; a Streamlit dashboard is sufficient; LLM stays optional. Next: dashboard + saved pipeline, thesis chapters, public GitHub repository | All implemented; Thesis I draft and repository sent 29 Nov 2026 |
+| Dec 2026 | Work "more than sufficient in scope and technical depth for Thesis I". Minor corrections: research questions numbered 1–4; architecture diagram must show the dashboard as implemented; keep the unseen-cardholder conclusions cautious (not generalised beyond the dataset). Thesis II plan approved. Keep the repository public with README and reproduction instructions | All corrections made |
 
 ## Status
 
@@ -87,7 +88,7 @@ class-imbalance handling, calibrated risk scoring, SHAP explanations, a prototyp
 | Streamlit dashboard with the saved pipeline | ✅ Completed (prototype) |
 | Unit and dashboard tests | ✅ Completed (17 unit tests) |
 | Public GitHub repository with README | ✅ Completed |
-| Thesis I draft | ✅ Sent 29 Nov 2026 |
+| Thesis I draft | ✅ Sent 29 Nov 2026; corrected after supervisor review (Dec 2026) |
 
 ## Plan for Thesis II
 
